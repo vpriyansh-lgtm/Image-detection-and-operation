@@ -1,0 +1,5 @@
+{
+  "name": "GestureVision HUD",
+  "description": "A gesture-controlled interface with hand tracking and camera capture. Control virtual apps with your finger motion.",
+  "requestFramePermissions": ["camera"]
+}
